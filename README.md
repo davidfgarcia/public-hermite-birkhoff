@@ -4,14 +4,23 @@
 
 Code, exact verification scripts, results and figures for the paper
 
-> David Figueiras-Garcia, *Generalized Hermite–Birkhoff interpolation of arbitrary order in any
-> dimension via singular-weight moving least squares*, preprint (2026), submitted for publication.
+> David Figueiras-Garcia, *Exact reproduction of Hermite–Birkhoff data by singular-weight moving
+> least squares*, arXiv:2612.08061 [math.NA] (2026). (Version 1 was titled *Generalized
+> Hermite–Birkhoff interpolation of arbitrary order in any dimension via singular-weight moving least
+> squares*.)
 
 SWIMLS fits, at every evaluation point x, a polynomial of degree m by weighted least squares to
 arbitrary linear differential data at the nodes (values, derivatives of any order, Laplacians,
 directional derivatives), with weights |x − x_i|^(−α) times a smooth factor, and evaluates the fit
 at x. The paper characterizes exactly which data are reproduced and proves convergence for
-compactly supported weights. This repository is release **v0.2.1**, the one cited by the paper.
+compactly supported weights. This is release **v0.2.2**, cited by version 2 of the paper.
+
+## Releases and paper versions
+Each paper version cites one frozen release; releases are never changed afterwards.
+- **v0.2.2** — arXiv:2612.08061 **v2**. Identical to v0.2.1 except that the legend and the note in
+  Figure 3 (`figures/e5_stability.*`, script `code/experiments/e5_stability.py`) were moved clear of
+  the curves; the data (`results/e5_stability.csv`) are unchanged.
+- **v0.2.1** — arXiv:2612.08061 **v1**; also the release pinned by the companion BVP paper's code.
 
 ## Contents
 - `code/hbmls/` – the library: `SingularMLS` (stable float evaluator with the exact singular limit

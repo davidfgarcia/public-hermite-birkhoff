@@ -67,9 +67,10 @@ if __name__ == "__main__":
         print(f"k={k} alpha={alpha}: worst error  " +
               "  ".join(f"{key.split(',')[0] if ',' not in key else key}: {np.nanmax(v):.1e}" for key, v in series.items()))
     axes[0].set_ylabel("error vs 120-digit reference")
-    axes[1].annotate("x: singular matrix\no: exactly zero error", (0.98, 0.5), xycoords="axes fraction",
-                     ha="right", va="bottom", fontsize=6.5, color=INK2)
-    axes[0].legend(fontsize=6.5, loc="upper left", labelcolor=INK2)
+    # placed in empty regions of the panels (legend and note clear of the curves and the x markers)
+    axes[1].annotate("x: singular matrix\no: exactly zero error", (0.17, 0.62), xycoords="axes fraction",
+                     ha="left", va="center", fontsize=6.5, color=INK2)
+    axes[0].legend(fontsize=6.5, loc="center", bbox_to_anchor=(0.55, 0.55), labelcolor=INK2)
     save(fig, "e5_stability")
     with open("../results/e5_stability.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))

@@ -1,20 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the paper it accompanies (preprint; the arXiv number will be added here)."
+message: "If you use this software, please cite the paper it accompanies (arXiv:2612.08061)."
 title: "hermite-birkhoff: singular-weight moving least squares (SWIMLS) for Hermite-Birkhoff data"
 type: software
 authors:
   - family-names: Figueiras-Garcia
     given-names: David
-version: 0.2.1
-date-released: 2026-11-18
+version: 0.2.2
+date-released: 2026-12-08
 doi: 10.5281/zenodo.24335737
 license: PolyForm-Noncommercial-1.0.0
 repository-code: "https://github.com/davidfgarcia/public-hermite-birkhoff"
 preferred-citation:
   type: article
-  title: "Generalized Hermite-Birkhoff interpolation of arbitrary order in any dimension via singular-weight moving least squares"
+  title: "Exact reproduction of Hermite-Birkhoff data by singular-weight moving least squares"
   authors:
     - family-names: Figueiras-Garcia
       given-names: David
   year: 2026
-  notes: "Preprint, submitted for publication."
+  notes: "Preprint, arXiv:2612.08061 [math.NA]."
+  identifiers:
+    - type: other
+      value: "arXiv:2612.08061"
