@@ -1,0 +1,2 @@
+u'(0) = -1/8
+OK: matches the derivation in the text (b = e^x/(2(1+e^x)), u'(0) = -b'(0))

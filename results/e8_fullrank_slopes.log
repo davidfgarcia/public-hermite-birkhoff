@@ -1,0 +1,6 @@
+values, m = 5, c = 3: grid points short of 21 nodes per N: [(64, 355), (128, 136), (256, 13), (512, 0), (1024, 0), (2048, 0), (4096, 0), (8192, 0)]
+  fit over N = 512..8192 (5 resolutions): slope u = 6.4377, slope grad = 5.4277
+values, m = 5, c = 4: grid points short of 21 nodes per N: [(64, 13), (128, 0), (256, 0), (512, 0), (1024, 0), (2048, 0), (4096, 0), (8192, 0)]
+  fit over N = 128..8192 (7 resolutions): slope u = 6.6580, slope grad = 5.7540
+control, values, m = 3, c = 2: grid points short of 10 nodes per N: [(64, 191), (128, 38), (256, 17), (512, 23), (1024, 19), (2048, 11), (4096, 12), (8192, 18)]
+control, values, m = 5, c = 2: grid points short of 21 nodes per N: [(64, 1089), (128, 1089), (256, 1089), (512, 1089), (1024, 1089), (2048, 1089), (4096, 1089), (8192, 1089)]

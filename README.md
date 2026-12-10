@@ -17,8 +17,13 @@ compactly supported weights. This is release **v0.2.2**, cited by version 2 of t
 
 ## Releases and paper versions
 Each paper version cites one frozen release; releases are never changed afterwards.
-- **v0.2.2** — arXiv:2612.08061 **v2**. Identical to v0.2.1 except that the legend and the note in
-  Figure 3 (`figures/e5_stability.*`, script `code/experiments/e5_stability.py`) were moved clear of
+- **v0.2.3** — arXiv:2612.08061 **v2**. Identical to v0.2.2 plus two scripts and their logs:
+  `code/proofs/remark_row_factors.py` (exact check of the example in Remark 3.7,
+  `results/proofs/remark_row_factors.log`) and `code/experiments/e8_fullrank_slopes.py` (the quintic
+  convergence slopes of Section 7.4 over the resolutions where every local fit has enough nodes,
+  from the saved `results/e8_compact.csv`; `results/e8_fullrank_slopes.log`).
+- **v0.2.2** — prepared for arXiv v2, superseded by v0.2.3 before v2 was posted. Identical to
+  v0.2.1 except that the legend and the note in Figure 3 (`figures/e5_stability.*`, script `code/experiments/e5_stability.py`) were moved clear of
   the curves; the data (`results/e5_stability.csv`) are unchanged.
 - **v0.2.1** — arXiv:2612.08061 **v1**; also the release pinned by the companion BVP paper's code.
 
